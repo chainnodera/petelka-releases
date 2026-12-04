@@ -1,0 +1,11 @@
+{
+ "versionCode": 19,
+ "versionName": "1.2",
+ "apk": "https://github.com/chainnodera/petelka-releases/releases/download/v1.2/Petelka-1.2.apk",
+ "sha256": "8eb8f9582821c022d4fbb3647b5b2833d9f77bea701d439f6add914250cc1c44",
+ "size": 610980,
+ "notes": {
+  "ru": "Новый дизайн в стиле Material 3, обновление из приложения",
+  "en": "New Material 3 design, in-app updates"
+ }
+}
