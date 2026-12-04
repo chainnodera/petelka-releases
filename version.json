@@ -1,11 +1,11 @@
 {
- "versionCode": 19,
- "versionName": "1.2",
- "apk": "https://github.com/chainnodera/petelka-releases/releases/download/v1.2/Petelka-1.2.apk",
- "sha256": "8eb8f9582821c022d4fbb3647b5b2833d9f77bea701d439f6add914250cc1c44",
+ "versionCode": 20,
+ "versionName": "1.3",
+ "apk": "https://github.com/chainnodera/petelka-releases/releases/download/v1.3/Petelka-1.3.apk",
+ "sha256": "163092aca1cb605a6cc0f42297f8b55483b6fede951b5bea001d82386c51976f",
  "size": 610980,
  "notes": {
-  "ru": "Новый дизайн в стиле Material 3, обновление из приложения",
-  "en": "New Material 3 design, in-app updates"
+  "ru": "Обновления теперь приходят с сайта labs.noderapay.com",
+  "en": "Updates now come from labs.noderapay.com"
  }
 }
