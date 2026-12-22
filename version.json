@@ -1,11 +1,11 @@
 {
- "versionCode": 20,
- "versionName": "1.3",
- "apk": "https://github.com/chainnodera/petelka-releases/releases/download/v1.3/Petelka-1.3.apk",
- "sha256": "163092aca1cb605a6cc0f42297f8b55483b6fede951b5bea001d82386c51976f",
- "size": 610980,
+ "versionCode": 21,
+ "versionName": "1.4",
+ "apk": "https://github.com/chainnodera/petelka-releases/releases/download/v1.4/Petelka-1.4.apk",
+ "sha256": "5a77e5baae6ea23269ae7b22c50c68b0754c97c9c8a6d6bee66422515c6d6905",
+ "size": 676516,
  "notes": {
-  "ru": "Обновления теперь приходят с сайта labs.noderapay.com",
-  "en": "Updates now come from labs.noderapay.com"
+  "ru": "Новый дизайн Nodera UI. Счётчик рисует ваше полотно. Фильтры проектов за одной кнопкой. Экран не гаснет в режиме «Руки заняты». Прогресс сохраняется.",
+  "en": "New Nodera UI design. The counter draws your fabric. Project filters behind one button. The screen stays on in hands-busy mode. Your progress is kept."
  }
 }
